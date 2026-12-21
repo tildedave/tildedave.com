@@ -11,6 +11,8 @@ I read sixty books this year.  Six books from Émile Zola's Macquart-Rougon seri
 
 I stuck it out through several books I hated just so I could see how stupid they truly were - and yes, they were incredibly stupid.  Nobody should ever read Zorba the Greek.
 
+I actually watched a few movies this year.  I caught up with Park Chan-wook by seeing No Other Choice and Decision to Leave, and I made it out to the theatres to see Primetime and The Other Side (alpinism as a selfish and ultimately pointless endeavor).
+
 Games?  I got sucked into Slay the Spire this year (through its much sillier sequel), and I think it's a perfect game - a personal top 3 of all time.  Magic has gone full Fortnite in a way where no longer want to "keep up" with the community, whether or not I buy any product.  I played and loved some Celeste custom levels through the Strawberry Jam Collab, and I'm playing through Silksong's DLC a little bit at a time.
 
 I still love [Advent of Code](https://adventofcode.com/)-style programming.  I did the Everybody Codes stories this year (OCaml still) and finished Advent of Code 2021 and 2026 in Haskell.  I have actually gotten half-OK at OCaml - all I needed to do was program in it for twenty years ... and for Jane Street Capital to release both a [real standard library](https://github.com/janestreet/base) and real [build tool](https://dune.build/) for it.
